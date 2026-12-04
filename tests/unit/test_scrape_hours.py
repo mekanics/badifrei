@@ -205,6 +205,47 @@ def _datatable_html(columns: list[str], rows: list[list[str]]) -> str:
     return f'<stzh-datatable columns="{col_json}" rows="{row_json}"></stzh-datatable>'
 
 
+class TestExtractTablesRowSchemas:
+    def test_legacy_cell_array_fixture_parses_identically(self):
+        fixture = (
+            Path(__file__).parents[1] / "fixtures" / "hours_legacy_rows.html"
+        ).read_text(encoding="utf-8")
+
+        table = sh.extract_tables(fixture)[0]
+
+        assert table["columns"] == ["Wochentag", "Zeit"]
+        assert table["rows"] == [
+            ["Montag–Freitag", "6–22 Uhr"],
+            ["Samstag, Sonntag", "9–18 Uhr"],
+        ]
+
+    def test_keyed_dict_fixture_uses_column_order_and_ignores_extra_keys(self):
+        fixture = (
+            Path(__file__).parents[1] / "fixtures" / "hours_keyed_dict_rows.html"
+        ).read_text(encoding="utf-8")
+
+        table = sh.extract_tables(fixture)[0]
+
+        assert table["columns"] == ["Wochentag", "Zeit"]
+        assert table["rows"] == [
+            ["Montag–Freitag", "6–22 Uhr"],
+            ["Samstag, Sonntag", "9–18 Uhr"],
+        ]
+
+    def test_keyed_dict_missing_column_value_becomes_empty_cell(self):
+        columns = [{"key": "day", "text": "Wochentag"}, {"key": "time", "text": "Zeit"}]
+        rows = [{"day": "Montag", "unlisted": "ignored"}]
+        col_json = html.escape(json.dumps(columns), quote=True)
+        row_json = html.escape(json.dumps(rows), quote=True)
+        page = (
+            f'<stzh-datatable columns="{col_json}" rows="{row_json}"></stzh-datatable>'
+        )
+
+        table = sh.extract_tables(page)[0]
+
+        assert table["rows"] == [["Montag", ""]]
+
+
 _HOURS_HTML = _datatable_html(_HOURS_COLUMNS, _HOURS_ROWS)
 
 

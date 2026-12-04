@@ -233,7 +233,11 @@ def extract_tables(html_text: str) -> list[dict]:
         col_texts = [_strip(str(c.get("text", ""))) for c in columns]
         parsed_rows = []
         for row in rows:
-            parsed_rows.append([_strip(str(c.get("value", ""))) for c in row])
+            if isinstance(row, dict):
+                cells = [row.get(c.get("key"), "") for c in columns]
+            else:
+                cells = [c.get("value", "") for c in row]
+            parsed_rows.append([_strip(str(cell)) for cell in cells])
         tables.append({"columns": col_texts, "rows": parsed_rows, "raw_rows": rows})
     return tables
 
