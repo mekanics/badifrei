@@ -1,7 +1,7 @@
 {
   "uid": "flb8803",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/sommerbaeder/unterer-letten.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-05",
   "tables": [
     {
       "columns": [
@@ -32,50 +32,30 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "9.–29. Mai"
-          },
-          {
-            "value": "9–14 Uhr<br>"
-          },
-          {
-            "value": "14–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "30. Mai–16. August"
-          },
-          {
-            "value": "9–14 Uhr"
-          },
-          {
-            "value": "14–21 Uhr<sup>1,2</sup>"
-          }
-        ],
-        [
-          {
-            "value": "17. August–6. September"
-          },
-          {
-            "value": "9–14 Uhr"
-          },
-          {
-            "value": "14–20 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "7.–20. September"
-          },
-          {
-            "value": "9–14 Uhr"
-          },
-          {
-            "value": "14–19 Uhr<sup>1</sup>"
-          }
-        ]
+        {
+          "id": "0",
+          "Sdhhl": "9.–29. Mai",
+          "HgUrm": "9–14 Uhr<br>",
+          "Yypxc": "14–20 Uhr"
+        },
+        {
+          "id": "1",
+          "Sdhhl": "30. Mai–16. August",
+          "HgUrm": "9–14 Uhr",
+          "Yypxc": "14–21 Uhr<sup>1,2</sup>"
+        },
+        {
+          "id": "2",
+          "Sdhhl": "17. August–6. September",
+          "HgUrm": "9–14 Uhr",
+          "Yypxc": "14–20 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "3",
+          "Sdhhl": "7.–20. September",
+          "HgUrm": "9–14 Uhr",
+          "Yypxc": "14–19 Uhr<sup>1</sup>"
+        }
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "uid": "SSD-11",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/sommerbaeder/seebach.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-05",
   "tables": [
     {
       "columns": [
@@ -39,62 +39,41 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "11.–30. April"
-          },
-          {
-            "value": "9–19 Uhr<sup>2</sup>"
-          }
-        ],
-        [
-          {
-            "value": "1.–8. Mai"
-          },
-          {
-            "value": "7–19 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "9.–29. Mai"
-          },
-          {
-            "value": "7–20 Uhr<br>"
-          }
-        ],
-        [
-          {
-            "value": "30. Mai–16. August"
-          },
-          {
-            "value": "7–21 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "17. August–6. September"
-          },
-          {
-            "value": "7–20 Uhr<sup>1</sup><br>"
-          }
-        ],
-        [
-          {
-            "value": "7.–27. September"
-          },
-          {
-            "value": "7–19 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "28. September–25. Oktober"
-          },
-          {
-            "value": "9–18 Uhr<sup>1, 2</sup>"
-          }
-        ]
+        {
+          "id": "0",
+          "zxSfY": "11.–30. April",
+          "cCiCk": "9–19 Uhr<sup>2</sup>"
+        },
+        {
+          "id": "1",
+          "zxSfY": "1.–8. Mai",
+          "cCiCk": "7–19 Uhr"
+        },
+        {
+          "id": "2",
+          "zxSfY": "9.–29. Mai",
+          "cCiCk": "7–20 Uhr<br>"
+        },
+        {
+          "id": "3",
+          "zxSfY": "30. Mai–16. August",
+          "cCiCk": "7–21 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "4",
+          "zxSfY": "17. August–6. September",
+          "cCiCk": "7–20 Uhr<sup>1</sup><br>"
+        },
+        {
+          "id": "5",
+          "zxSfY": "7.–27. September",
+          "cCiCk": "7–19 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "6",
+          "zxSfY": "28. September–25. Oktober",
+          "cCiCk": "9–18 Uhr<sup>1, 2</sup>"
+        }
       ]
     }
   ]

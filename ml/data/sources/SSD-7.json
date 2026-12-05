@@ -1,7 +1,7 @@
 {
   "uid": "SSD-7",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/oerlikon.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-05",
   "tables": [
     {
       "columns": [
@@ -39,62 +39,41 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "Montag"
-          },
-          {
-            "value": "6–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Dienstag"
-          },
-          {
-            "value": "6–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Mittwoch"
-          },
-          {
-            "value": "6–22 Uhr<br>14–16 Uhr Kinderspielnachmittag"
-          }
-        ],
-        [
-          {
-            "value": "Donnerstag"
-          },
-          {
-            "value": "6–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Freitag"
-          },
-          {
-            "value": "6–22 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Samstag"
-          },
-          {
-            "value": "6–22 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Sonntag"
-          },
-          {
-            "value": "6–22 Uhr"
-          }
-        ]
+        {
+          "id": "0",
+          "NRAdd": "Montag",
+          "Xhxkm": "6–20 Uhr"
+        },
+        {
+          "id": "1",
+          "NRAdd": "Dienstag",
+          "Xhxkm": "6–20 Uhr"
+        },
+        {
+          "id": "2",
+          "NRAdd": "Mittwoch",
+          "Xhxkm": "6–22 Uhr<br>14–16 Uhr Kinderspielnachmittag"
+        },
+        {
+          "id": "3",
+          "NRAdd": "Donnerstag",
+          "Xhxkm": "6–20 Uhr"
+        },
+        {
+          "id": "4",
+          "NRAdd": "Freitag",
+          "Xhxkm": "6–22 Uhr"
+        },
+        {
+          "id": "5",
+          "NRAdd": "Samstag",
+          "Xhxkm": "6–22 Uhr"
+        },
+        {
+          "id": "6",
+          "NRAdd": "Sonntag",
+          "Xhxkm": "6–22 Uhr"
+        }
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "uid": "seb6947",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/sommerbaeder/tiefenbrunnen.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-05",
   "tables": [
     {
       "columns": [
@@ -32,50 +32,30 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "9.–29. Mai"
-          },
-          {
-            "value": "9–14 Uhr<br>"
-          },
-          {
-            "value": "14–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "30. Mai–16. August"
-          },
-          {
-            "value": "9–14 Uhr"
-          },
-          {
-            "value": "14–21 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "17. August–6. September"
-          },
-          {
-            "value": "9–14 Uhr"
-          },
-          {
-            "value": "14–20 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "7.–27. September"
-          },
-          {
-            "value": "9–14 Uhr"
-          },
-          {
-            "value": "14–19 Uhr<sup>1</sup>"
-          }
-        ]
+        {
+          "id": "0",
+          "RZHrk": "9.–29. Mai",
+          "aiVdO": "9–14 Uhr<br>",
+          "tNAlY": "14–20 Uhr"
+        },
+        {
+          "id": "1",
+          "RZHrk": "30. Mai–16. August",
+          "aiVdO": "9–14 Uhr",
+          "tNAlY": "14–21 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "2",
+          "RZHrk": "17. August–6. September",
+          "aiVdO": "9–14 Uhr",
+          "tNAlY": "14–20 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "3",
+          "RZHrk": "7.–27. September",
+          "aiVdO": "9–14 Uhr",
+          "tNAlY": "14–19 Uhr<sup>1</sup>"
+        }
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "uid": "SSD-4",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/city.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-05",
   "tables": [
     {
       "columns": [
@@ -15,14 +15,11 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "Montag–Sonntag"
-          },
-          {
-            "value": "6–22 Uhr"
-          }
-        ]
+        {
+          "id": "0",
+          "IjsGF": "Montag–Sonntag",
+          "IXdlB": "6–22 Uhr"
+        }
       ]
     },
     {
@@ -59,61 +56,36 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "Montag"
-          },
-          {
-            "value": "8–22 Uhr"
-          },
-          {
-            "value": "gemischt"
-          }
-        ],
-        [
-          {
-            "value": "Dienstag"
-          },
-          {
-            "value": "8–14 Uhr<br>14–22 Uhr"
-          },
-          {
-            "value": "Frauen<br>gemischt"
-          }
-        ],
-        [
-          {
-            "value": "Mittwoch"
-          },
-          {
-            "value": "8–22 Uhr"
-          },
-          {
-            "value": "gemischt"
-          }
-        ],
-        [
-          {
-            "value": "Donnerstag"
-          },
-          {
-            "value": "8–18 Uhr<br>18–22 Uhr"
-          },
-          {
-            "value": "gemischt<br>Frauen"
-          }
-        ],
-        [
-          {
-            "value": "Freitag–Sonntag"
-          },
-          {
-            "value": "8–22 Uhr"
-          },
-          {
-            "value": "gemischt"
-          }
-        ]
+        {
+          "id": "0",
+          "XCQmV": "Montag",
+          "GLIqy": "8–22 Uhr",
+          "dgvzZ": "gemischt"
+        },
+        {
+          "id": "1",
+          "XCQmV": "Dienstag",
+          "GLIqy": "8–14 Uhr<br>14–22 Uhr",
+          "dgvzZ": "Frauen<br>gemischt"
+        },
+        {
+          "id": "2",
+          "XCQmV": "Mittwoch",
+          "GLIqy": "8–22 Uhr",
+          "dgvzZ": "gemischt"
+        },
+        {
+          "id": "3",
+          "XCQmV": "Donnerstag",
+          "GLIqy": "8–18 Uhr<br>18–22 Uhr",
+          "dgvzZ": "gemischt<br>Frauen"
+        },
+        {
+          "id": "4",
+          "XCQmV": "Freitag–Sonntag",
+          "GLIqy": "8–22 Uhr",
+          "dgvzZ": "gemischt"
+        }
       ]
     }
   ]
