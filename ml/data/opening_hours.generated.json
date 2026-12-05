@@ -297,7 +297,7 @@
     {
       "uid": "SSD-5",
       "confidence": "official_structured",
-      "scraped_at": "2026-11-30",
+      "scraped_at": "2026-12-05",
       "periods": [
         {
           "from": null,
@@ -309,7 +309,8 @@
             {
               "open": "09:00",
               "close": "15:00",
-              "condition": "always"
+              "condition": "always",
+              "label": "', 'style': {'width': '200'}, 'valign': 'auto'}"
             }
           ]
         },
@@ -523,7 +524,7 @@
       "source": {
         "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/kaeferberg.html",
         "layout": "stzh_datatable",
-        "scraped_at": "2026-11-30",
+        "scraped_at": "2026-12-05",
         "confidence": "official_structured"
       }
     },

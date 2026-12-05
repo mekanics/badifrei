@@ -1,7 +1,7 @@
 {
   "uid": "SSD-3",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/bungertwies.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-05",
   "tables": [
     {
       "columns": [
@@ -39,62 +39,41 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "Montag<sup>1</sup>"
-          },
-          {
-            "value": "12–13.30 Uhr <br>16–19 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Dienstag"
-          },
-          {
-            "value": "12–13.30 Uhr  <br>16–19 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Mittwoch<sup>2</sup>"
-          },
-          {
-            "value": "12–14 Uhr<br>14–16 Uhr Kinderspielnachmittag<br>16–19 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Donnerstag"
-          },
-          {
-            "value": "12.30–19 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Freitag"
-          },
-          {
-            "value": "kein öffentliches Schwimmen"
-          }
-        ],
-        [
-          {
-            "value": "Samstag"
-          },
-          {
-            "value": "kein öffentliches Schwimmen"
-          }
-        ],
-        [
-          {
-            "value": "Sonntag<br>(und Feiertage<sup>3</sup>)"
-          },
-          {
-            "value": "9–16 Uhr"
-          }
-        ]
+        {
+          "id": "0",
+          "kcege": "Montag<sup>1</sup>",
+          "lEgVb": "12–13.30 Uhr <br>16–19 Uhr"
+        },
+        {
+          "id": "1",
+          "kcege": "Dienstag",
+          "lEgVb": "12–13.30 Uhr  <br>16–19 Uhr"
+        },
+        {
+          "id": "2",
+          "kcege": "Mittwoch<sup>2</sup>",
+          "lEgVb": "12–14 Uhr<br>14–16 Uhr Kinderspielnachmittag<br>16–19 Uhr"
+        },
+        {
+          "id": "3",
+          "kcege": "Donnerstag",
+          "lEgVb": "12.30–19 Uhr"
+        },
+        {
+          "id": "4",
+          "kcege": "Freitag",
+          "lEgVb": "kein öffentliches Schwimmen"
+        },
+        {
+          "id": "5",
+          "kcege": "Samstag",
+          "lEgVb": "kein öffentliches Schwimmen"
+        },
+        {
+          "id": "6",
+          "kcege": "Sonntag<br>(und Feiertage<sup>3</sup>)",
+          "lEgVb": "9–16 Uhr"
+        }
       ]
     }
   ]

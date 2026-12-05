@@ -1,7 +1,7 @@
 {
   "uid": "seb6946",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/sommerbaeder/mythenquai.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-05",
   "tables": [
     {
       "columns": [
@@ -32,50 +32,30 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "9.–29. Mai"
-          },
-          {
-            "value": "7–14 Uhr<br>"
-          },
-          {
-            "value": "14–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "30. Mai–16. August"
-          },
-          {
-            "value": "7–14 Uhr"
-          },
-          {
-            "value": "14–21 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "17. August–6. September"
-          },
-          {
-            "value": "7–14 Uhr"
-          },
-          {
-            "value": "14–20 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "7.–27. September"
-          },
-          {
-            "value": "7–14 Uhr"
-          },
-          {
-            "value": "14–19 Uhr<sup>1</sup>"
-          }
-        ]
+        {
+          "id": "0",
+          "FENju": "9.–29. Mai",
+          "UkRFJ": "7–14 Uhr<br>",
+          "BHgnn": "14–20 Uhr"
+        },
+        {
+          "id": "1",
+          "FENju": "30. Mai–16. August",
+          "UkRFJ": "7–14 Uhr",
+          "BHgnn": "14–21 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "2",
+          "FENju": "17. August–6. September",
+          "UkRFJ": "7–14 Uhr",
+          "BHgnn": "14–20 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "3",
+          "FENju": "7.–27. September",
+          "UkRFJ": "7–14 Uhr",
+          "BHgnn": "14–19 Uhr<sup>1</sup>"
+        }
       ]
     }
   ]
