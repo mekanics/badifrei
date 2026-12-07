@@ -1,7 +1,7 @@
 {
   "uid": "fb012",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/sommerbaeder/heuried.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-07",
   "tables": [
     {
       "columns": [
@@ -32,50 +32,30 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "9.–29. Mai"
-          },
-          {
-            "value": "9–14 Uhr"
-          },
-          {
-            "value": "14–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "30. Mai–16. August"
-          },
-          {
-            "value": "9–14 Uhr"
-          },
-          {
-            "value": "14–21 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "17. August–6. September"
-          },
-          {
-            "value": "9–14 Uhr"
-          },
-          {
-            "value": "14–20 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "7.–20. September"
-          },
-          {
-            "value": "9–14 Uhr"
-          },
-          {
-            "value": "14–19 Uhr<sup>1</sup>"
-          }
-        ]
+        {
+          "id": "0",
+          "XWhqL": "9.–29. Mai",
+          "hbfix": "9–14 Uhr",
+          "HCaik": "14–20 Uhr"
+        },
+        {
+          "id": "1",
+          "XWhqL": "30. Mai–16. August",
+          "hbfix": "9–14 Uhr",
+          "HCaik": "14–21 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "2",
+          "XWhqL": "17. August–6. September",
+          "hbfix": "9–14 Uhr",
+          "HCaik": "14–20 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "3",
+          "XWhqL": "7.–20. September",
+          "hbfix": "9–14 Uhr",
+          "HCaik": "14–19 Uhr<sup>1</sup>"
+        }
       ]
     }
   ]
