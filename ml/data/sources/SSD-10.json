@@ -1,7 +1,7 @@
 {
   "uid": "SSD-10",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/sommerbaeder/utoquai.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-07",
   "tables": [
     {
       "columns": [
@@ -39,62 +39,41 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "11.–30. April"
-          },
-          {
-            "value": "9–19 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "1.–8. Mai"
-          },
-          {
-            "value": "7–19 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "9.–29. Mai"
-          },
-          {
-            "value": "7–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "30. Mai–16. August"
-          },
-          {
-            "value": "7–21 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "17. August–6. September"
-          },
-          {
-            "value": "7–20 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "7.–27. September"
-          },
-          {
-            "value": "7–19 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "28. September–25. Oktober"
-          },
-          {
-            "value": "9–18 Uhr<sup>1</sup>"
-          }
-        ]
+        {
+          "id": "0",
+          "IpUDI": "11.–30. April",
+          "zGNaT": "9–19 Uhr"
+        },
+        {
+          "id": "1",
+          "IpUDI": "1.–8. Mai",
+          "zGNaT": "7–19 Uhr"
+        },
+        {
+          "id": "2",
+          "IpUDI": "9.–29. Mai",
+          "zGNaT": "7–20 Uhr"
+        },
+        {
+          "id": "3",
+          "IpUDI": "30. Mai–16. August",
+          "zGNaT": "7–21 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "4",
+          "IpUDI": "17. August–6. September",
+          "zGNaT": "7–20 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "5",
+          "IpUDI": "7.–27. September",
+          "zGNaT": "7–19 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "6",
+          "IpUDI": "28. September–25. Oktober",
+          "zGNaT": "9–18 Uhr<sup>1</sup>"
+        }
       ]
     }
   ]

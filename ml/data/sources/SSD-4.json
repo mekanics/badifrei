@@ -1,7 +1,7 @@
 {
   "uid": "SSD-4",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/city.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-07",
   "tables": [
     {
       "columns": [
@@ -15,14 +15,11 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "Montag–Sonntag"
-          },
-          {
-            "value": "6–22 Uhr"
-          }
-        ]
+        {
+          "id": "0",
+          "OqgQj": "Montag–Sonntag",
+          "WiSdh": "6–22 Uhr"
+        }
       ]
     },
     {
@@ -59,61 +56,36 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "Montag"
-          },
-          {
-            "value": "8–22 Uhr"
-          },
-          {
-            "value": "gemischt"
-          }
-        ],
-        [
-          {
-            "value": "Dienstag"
-          },
-          {
-            "value": "8–14 Uhr<br>14–22 Uhr"
-          },
-          {
-            "value": "Frauen<br>gemischt"
-          }
-        ],
-        [
-          {
-            "value": "Mittwoch"
-          },
-          {
-            "value": "8–22 Uhr"
-          },
-          {
-            "value": "gemischt"
-          }
-        ],
-        [
-          {
-            "value": "Donnerstag"
-          },
-          {
-            "value": "8–18 Uhr<br>18–22 Uhr"
-          },
-          {
-            "value": "gemischt<br>Frauen"
-          }
-        ],
-        [
-          {
-            "value": "Freitag–Sonntag"
-          },
-          {
-            "value": "8–22 Uhr"
-          },
-          {
-            "value": "gemischt"
-          }
-        ]
+        {
+          "id": "0",
+          "BcSAF": "Montag",
+          "pvIlY": "8–22 Uhr",
+          "NlpLb": "gemischt"
+        },
+        {
+          "id": "1",
+          "BcSAF": "Dienstag",
+          "pvIlY": "8–14 Uhr<br>14–22 Uhr",
+          "NlpLb": "Frauen<br>gemischt"
+        },
+        {
+          "id": "2",
+          "BcSAF": "Mittwoch",
+          "pvIlY": "8–22 Uhr",
+          "NlpLb": "gemischt"
+        },
+        {
+          "id": "3",
+          "BcSAF": "Donnerstag",
+          "pvIlY": "8–18 Uhr<br>18–22 Uhr",
+          "NlpLb": "gemischt<br>Frauen"
+        },
+        {
+          "id": "4",
+          "BcSAF": "Freitag–Sonntag",
+          "pvIlY": "8–22 Uhr",
+          "NlpLb": "gemischt"
+        }
       ]
     }
   ]

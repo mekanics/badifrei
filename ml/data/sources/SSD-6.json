@@ -1,7 +1,7 @@
 {
   "uid": "SSD-6",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/leimbach.html",
-  "scraped_at": "2026-10-12",
+  "scraped_at": "2026-12-07",
   "tables": [
     {
       "columns": [
@@ -39,62 +39,41 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "Montag"
-          },
-          {
-            "value": "6–8 Uhr<sup>1</sup><br>12–21 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Dienstag"
-          },
-          {
-            "value": "6–8 Uhr<br>12–21 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Mittwoch"
-          },
-          {
-            "value": "6–21 Uhr<br>"
-          }
-        ],
-        [
-          {
-            "value": "Donnerstag"
-          },
-          {
-            "value": "6–8 Uhr<br>12–21 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Freitag"
-          },
-          {
-            "value": "6–8 Uhr<sup>1</sup><br>12–21 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Samstag"
-          },
-          {
-            "value": "9–18 Uhr<br>9–14 Uhr Familienschwimmen<br>14.30–18 Uhr Sportschwimmen"
-          }
-        ],
-        [
-          {
-            "value": "Sonntag (und Feiertage)"
-          },
-          {
-            "value": "9–18 Uhr"
-          }
-        ]
+        {
+          "id": "0",
+          "yRcVP": "Montag",
+          "sLhcG": "6–8 Uhr<sup>1</sup><br>12–21 Uhr"
+        },
+        {
+          "id": "1",
+          "yRcVP": "Dienstag",
+          "sLhcG": "6–8 Uhr<br>12–21 Uhr"
+        },
+        {
+          "id": "2",
+          "yRcVP": "Mittwoch",
+          "sLhcG": "6–21 Uhr<br>"
+        },
+        {
+          "id": "3",
+          "yRcVP": "Donnerstag",
+          "sLhcG": "6–8 Uhr<br>12–21 Uhr"
+        },
+        {
+          "id": "4",
+          "yRcVP": "Freitag",
+          "sLhcG": "6–8 Uhr<sup>1</sup><br>12–21 Uhr"
+        },
+        {
+          "id": "5",
+          "yRcVP": "Samstag",
+          "sLhcG": "9–18 Uhr<br>9–14 Uhr Familienschwimmen<br>14.30–18 Uhr Sportschwimmen"
+        },
+        {
+          "id": "6",
+          "yRcVP": "Sonntag (und Feiertage)",
+          "sLhcG": "9–18 Uhr"
+        }
       ]
     },
     {
@@ -105,199 +84,204 @@
       ],
       "rows": [
         [
-          "Montag",
-          "12–21 Uhr",
-          "gemischt"
+          "{'value': 'Montag', 'style': {'width': '97'}, 'valign': 'auto'}",
+          "{'value': '12–21 Uhr', 'style': {'width': '146'}, 'valign': 'auto'}",
+          "{'value': 'gemischt', 'style': {'width': '146'}, 'valign': 'auto'}"
         ],
         [
-          "Dienstag",
-          "12–21 Uhr",
-          "gemischt"
+          "{'value': 'Dienstag', 'style': {'width': '97'}, 'valign': 'auto'}",
+          "{'value': '12–21 Uhr', 'style': {'width': '146'}, 'valign': 'auto'}",
+          "{'value': 'gemischt', 'style': {'width': '146'}, 'valign': 'auto'}"
         ],
         [
-          "Mittwoch",
-          "12–21 Uhr",
-          "Frauen"
+          "{'value': 'Mittwoch', 'style': {'width': '97'}, 'valign': 'auto'}",
+          "{'value': '12–21 Uhr', 'style': {'width': '146'}, 'valign': 'auto'}",
+          "{'value': 'Frauen', 'style': {'width': '146'}, 'valign': 'auto'}"
         ],
         [
-          "Donnerstag",
-          "12–21 Uhr",
-          "gemischt"
+          "{'value': 'Donnerstag', 'style': {'width': '97'}, 'valign': 'auto'}",
+          "{'value': '12–21 Uhr', 'style': {'width': '146'}, 'valign': 'auto'}",
+          "{'value': 'gemischt', 'style': {'width': '146'}, 'valign': 'auto'}"
         ],
         [
-          "Freitag",
-          "12–21 Uhr",
-          "gemischt"
+          "{'value': 'Freitag', 'style': {'width': '97'}, 'valign': 'auto'}",
+          "{'value': '12–21 Uhr', 'style': {'width': '146'}, 'valign': 'auto'}",
+          "{'value': 'gemischt', 'style': {'width': '146'}, 'valign': 'auto'}"
         ],
         [
-          "Samstag",
+          "{'value': 'Samstag', 'style': {'width': '97'}, 'valign': 'auto'}",
+          "{'value': '9–18 Uhr', 'style': {'width': '146'}, 'valign': 'auto'}",
+          "{'value': 'gemischt', 'style': {'width': '146'}, 'valign': 'auto'}"
+        ],
+        [
+          "{'value': 'Sonntag | (und Feiertage)', 'style': {'width': '97'}, 'valign': 'auto'}",
           "9–18 Uhr",
-          "gemischt"
-        ],
-        [
-          "Sonntag | (und Feiertage)",
-          "9–18 Uhr",
-          "gemischt"
+          "{'value': 'gemischt', 'style': {'width': '146'}, 'valign': 'auto'}"
         ]
       ],
       "raw_rows": [
-        [
-          {
+        {
+          "id": "0",
+          "WIBrf": {
             "value": "<p>Montag</p>",
             "style": {
               "width": "97"
             },
             "valign": "auto"
           },
-          {
+          "pnzmV": {
             "value": "<p>12–21 Uhr</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           },
-          {
+          "COVON": {
             "value": "<p>gemischt</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           }
-        ],
-        [
-          {
+        },
+        {
+          "id": "1",
+          "WIBrf": {
             "value": "<p>Dienstag</p>",
             "style": {
               "width": "97"
             },
             "valign": "auto"
           },
-          {
+          "pnzmV": {
             "value": "<p>12–21 Uhr</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           },
-          {
+          "COVON": {
             "value": "<p>gemischt</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           }
-        ],
-        [
-          {
+        },
+        {
+          "id": "2",
+          "WIBrf": {
             "value": "<p>Mittwoch</p>",
             "style": {
               "width": "97"
             },
             "valign": "auto"
           },
-          {
+          "pnzmV": {
             "value": "<p>12–21 Uhr</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           },
-          {
+          "COVON": {
             "value": "<p>Frauen</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           }
-        ],
-        [
-          {
+        },
+        {
+          "id": "3",
+          "WIBrf": {
             "value": "<p>Donnerstag</p>",
             "style": {
               "width": "97"
             },
             "valign": "auto"
           },
-          {
+          "pnzmV": {
             "value": "<p>12–21 Uhr</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           },
-          {
+          "COVON": {
             "value": "<p>gemischt</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           }
-        ],
-        [
-          {
+        },
+        {
+          "id": "4",
+          "WIBrf": {
             "value": "<p>Freitag</p>",
             "style": {
               "width": "97"
             },
             "valign": "auto"
           },
-          {
+          "pnzmV": {
             "value": "<p>12–21 Uhr</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           },
-          {
+          "COVON": {
             "value": "<p>gemischt</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           }
-        ],
-        [
-          {
+        },
+        {
+          "id": "5",
+          "WIBrf": {
             "value": "<p>Samstag</p>",
             "style": {
               "width": "97"
             },
             "valign": "auto"
           },
-          {
+          "pnzmV": {
             "value": "<p>9–18 Uhr</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           },
-          {
+          "COVON": {
             "value": "<p>gemischt</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           }
-        ],
-        [
-          {
+        },
+        {
+          "id": "6",
+          "WIBrf": {
             "value": "<p>Sonntag<br>(und Feiertage)</p>",
             "style": {
               "width": "97"
             },
             "valign": "auto"
           },
-          {
-            "value": "9–18 Uhr"
-          },
-          {
+          "pnzmV": "9–18 Uhr",
+          "COVON": {
             "value": "<p>gemischt</p>",
             "style": {
               "width": "146"
             },
             "valign": "auto"
           }
-        ]
+        }
       ]
     }
   ]

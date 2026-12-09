@@ -1,7 +1,7 @@
 {
   "uid": "SSD-7",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/oerlikon.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-07",
   "tables": [
     {
       "columns": [
@@ -39,62 +39,41 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "Montag"
-          },
-          {
-            "value": "6–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Dienstag"
-          },
-          {
-            "value": "6–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Mittwoch"
-          },
-          {
-            "value": "6–22 Uhr<br>14–16 Uhr Kinderspielnachmittag"
-          }
-        ],
-        [
-          {
-            "value": "Donnerstag"
-          },
-          {
-            "value": "6–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Freitag"
-          },
-          {
-            "value": "6–22 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Samstag"
-          },
-          {
-            "value": "6–22 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Sonntag"
-          },
-          {
-            "value": "6–22 Uhr"
-          }
-        ]
+        {
+          "id": "0",
+          "tsFxm": "Montag",
+          "MOXDk": "6–20 Uhr"
+        },
+        {
+          "id": "1",
+          "tsFxm": "Dienstag",
+          "MOXDk": "6–20 Uhr"
+        },
+        {
+          "id": "2",
+          "tsFxm": "Mittwoch",
+          "MOXDk": "6–22 Uhr<br>14–16 Uhr Kinderspielnachmittag"
+        },
+        {
+          "id": "3",
+          "tsFxm": "Donnerstag",
+          "MOXDk": "6–20 Uhr"
+        },
+        {
+          "id": "4",
+          "tsFxm": "Freitag",
+          "MOXDk": "6–22 Uhr"
+        },
+        {
+          "id": "5",
+          "tsFxm": "Samstag",
+          "MOXDk": "6–22 Uhr"
+        },
+        {
+          "id": "6",
+          "tsFxm": "Sonntag",
+          "MOXDk": "6–22 Uhr"
+        }
       ]
     }
   ]

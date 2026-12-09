@@ -1,7 +1,7 @@
 {
   "uid": "LETZI-1",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/sommerbaeder/letzigraben.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-07",
   "tables": [
     {
       "columns": [
@@ -31,46 +31,31 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "1.–8. Mai"
-          },
-          {
-            "value": "7–19 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "9.–29. Mai"
-          },
-          {
-            "value": "7–20 Uhr<br>"
-          }
-        ],
-        [
-          {
-            "value": "30. Mai–16. August"
-          },
-          {
-            "value": "7–21 Uhr<sup>1</sup>"
-          }
-        ],
-        [
-          {
-            "value": "17. August–6. September"
-          },
-          {
-            "value": "7–20 Uhr<sup>1</sup><br>"
-          }
-        ],
-        [
-          {
-            "value": "7.–27. September"
-          },
-          {
-            "value": "7–19 Uhr<sup>1</sup>"
-          }
-        ]
+        {
+          "id": "0",
+          "cfgbm": "1.–8. Mai",
+          "vheab": "7–19 Uhr"
+        },
+        {
+          "id": "1",
+          "cfgbm": "9.–29. Mai",
+          "vheab": "7–20 Uhr<br>"
+        },
+        {
+          "id": "2",
+          "cfgbm": "30. Mai–16. August",
+          "vheab": "7–21 Uhr<sup>1</sup>"
+        },
+        {
+          "id": "3",
+          "cfgbm": "17. August–6. September",
+          "vheab": "7–20 Uhr<sup>1</sup><br>"
+        },
+        {
+          "id": "4",
+          "cfgbm": "7.–27. September",
+          "vheab": "7–19 Uhr<sup>1</sup>"
+        }
       ]
     }
   ]

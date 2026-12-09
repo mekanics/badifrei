@@ -1,7 +1,7 @@
 {
   "uid": "SSD-2",
   "url": "https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/blaesi.html",
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-07",
   "tables": [
     {
       "columns": [
@@ -35,54 +35,36 @@
         ]
       ],
       "raw_rows": [
-        [
-          {
-            "value": "Montag"
-          },
-          {
-            "value": "12–19 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Dienstag"
-          },
-          {
-            "value": "9–20 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Mittwoch"
-          },
-          {
-            "value": "9–19 Uhr<br>14–16.30 Uhr Kinderspielnachmittag"
-          }
-        ],
-        [
-          {
-            "value": "Donnerstag"
-          },
-          {
-            "value": "9–22 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Freitag"
-          },
-          {
-            "value": "9–19 Uhr"
-          }
-        ],
-        [
-          {
-            "value": "Samstag, Sonntag<br>(und Feiertage)"
-          },
-          {
-            "value": "9–16 Uhr Mai–September<br>9–18 Uhr Oktober–April"
-          }
-        ]
+        {
+          "id": "0",
+          "AMHOA": "Montag",
+          "sWfBX": "12–19 Uhr"
+        },
+        {
+          "id": "1",
+          "AMHOA": "Dienstag",
+          "sWfBX": "9–20 Uhr"
+        },
+        {
+          "id": "2",
+          "AMHOA": "Mittwoch",
+          "sWfBX": "9–19 Uhr<br>14–16.30 Uhr Kinderspielnachmittag"
+        },
+        {
+          "id": "3",
+          "AMHOA": "Donnerstag",
+          "sWfBX": "9–22 Uhr"
+        },
+        {
+          "id": "4",
+          "AMHOA": "Freitag",
+          "sWfBX": "9–19 Uhr"
+        },
+        {
+          "id": "5",
+          "AMHOA": "Samstag, Sonntag<br>(und Feiertage)",
+          "sWfBX": "9–16 Uhr Mai–September<br>9–18 Uhr Oktober–April"
+        }
       ]
     }
   ]
