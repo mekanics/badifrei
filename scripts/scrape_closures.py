@@ -16,11 +16,17 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-import httpx
+# Make the project root importable when run directly (python scripts/x.py)
+_PROJECT_ROOT = str(Path(__file__).resolve().parents[1])
+if _PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, _PROJECT_ROOT)
+
+from scripts.http_fetch import get_text  # noqa: E402
 
 ZURICH = ZoneInfo("Europe/Zurich")
 DEFAULT_URL = (
@@ -371,6 +377,10 @@ def classify_clear(html: str, closures: list[dict], scraped_at: date) -> str | N
     )
 
 
+def fetch_page(url: str) -> str:
+    return get_text(url)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--url", default=DEFAULT_URL)
@@ -391,9 +401,7 @@ def main() -> int:
     if args.from_file:
         html = args.from_file.read_text(encoding="utf-8")
     else:
-        response = httpx.get(args.url, timeout=30.0, follow_redirects=True)
-        response.raise_for_status()
-        html = response.text
+        html = fetch_page(args.url)
 
     closures = parse_revision_lines(html, year=args.year)
     scraped_at = args.today or date.today()

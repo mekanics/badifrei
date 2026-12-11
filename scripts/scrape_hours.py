@@ -14,11 +14,17 @@ import calendar
 import html
 import json
 import re
+import sys
 from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-import httpx
+# Make the project root importable when run directly (python scripts/x.py)
+_PROJECT_ROOT = str(Path(__file__).resolve().parents[1])
+if _PROJECT_ROOT not in sys.path:
+    sys.path.insert(0, _PROJECT_ROOT)
+
+from scripts.http_fetch import get_text  # noqa: E402
 
 ZURICH = ZoneInfo("Europe/Zurich")
 ROOT = Path(__file__).resolve().parents[1]
@@ -365,9 +371,7 @@ def slug_from_official_url(url: str) -> tuple[str, str] | None:
 
 
 def fetch(url: str) -> str:
-    response = httpx.get(url, timeout=30.0, follow_redirects=True)
-    response.raise_for_status()
-    return response.text
+    return get_text(url)
 
 
 def merge_periods(
