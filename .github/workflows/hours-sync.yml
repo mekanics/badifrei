@@ -10,11 +10,21 @@ permissions:
   contents: write
   pull-requests: write
 
+# One sync at a time: a manual dispatch overlapping the schedule (or a still-open
+# sync PR being updated) must queue, not race on the chore/hours-sync branch.
+concurrency:
+  group: hours-sync
+  cancel-in-progress: false
+
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
+      # Always sync from current main, never from a stale sync-branch checkout
       - uses: actions/checkout@v7
+        with:
+          ref: main
 
       - uses: astral-sh/setup-uv@v10.4.2
 
